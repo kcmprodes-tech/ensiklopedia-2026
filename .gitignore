@@ -1,0 +1,8 @@
+# Sistem
+.DS_Store
+
+# Vercel (dibuat otomatis saat deploy)
+.vercel
+
+# Pengaturan Claude Code pribadi
+.claude/settings.local.json

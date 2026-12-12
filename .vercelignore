@@ -1,0 +1,5 @@
+# Tidak ikut diunggah ke Vercel
+.claude
+.vercel
+.DS_Store
+.vercelignore
