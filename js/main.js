@@ -1,4 +1,4 @@
-/* Dengar, Dengar, Dengar · Ensiklopedia 2026
+/* Dengar, Dengar, Dengar · Kaleidoskop 2026
    Interaksi halaman: entrance hero, kotak kejadian yang bergerak & berbalik,
    parallax, hero menempel dengan terowongan foto saat scroll, reveal saat scroll, tombol Dengarkan (Web Speech),
    tumpukan kartu persona, carousel tindak lanjut, dan peta suara. */

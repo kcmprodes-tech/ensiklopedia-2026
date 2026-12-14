@@ -1,4 +1,4 @@
-# Ensiklopedia 2026 · "Dengar, Dengar, Dengar"
+# Kaleidoskop 2026 · "Dengar, Dengar, Dengar"
 
 Landing page kilas balik 2026 untuk Kompas.id. Halaman statis (HTML, CSS, JavaScript) tanpa proses build.
 
